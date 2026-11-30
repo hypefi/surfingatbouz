@@ -105,7 +105,8 @@
       "category": "morocco-surf-spots",
       "servicePath": "/surf-guiding",
       "intent": "informational",
-      "status": "pending"
+      "status": "published",
+      "publishedSlug": "best-beginner-surf-beaches-morocco-atlantic"
     },
     {
       "id": "surf-week-bouznika-villa-stay",
